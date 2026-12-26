@@ -47,6 +47,15 @@
 
 ---
 
+## Public Repositories
+
+| Repository | Description |
+|---|---|
+| [**Tour Booking API**](https://github.com/WebAraHQ/tour-booking-api) | Node.js demo API for browsing tours, checking departures and creating or cancelling bookings. It uses fictional in-memory data and is not deployed. |
+| [**Business Landing Template**](https://github.com/WebAraHQ/business-landing-template) | Responsive bilingual English/Persian landing page template with RTL support and dark mode. [View the live demo](https://webarahq.github.io/business-landing-template/). |
+
+---
+
 ## Our Stack
 
 <p>
